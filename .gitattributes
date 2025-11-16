@@ -1,1 +1,2 @@
 artwork/flostation.xcf filter=lfs diff=lfs merge=lfs -text
+bootsplash/flostation.mp4 filter=lfs diff=lfs merge=lfs -text
