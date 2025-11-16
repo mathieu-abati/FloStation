@@ -1,5 +1,11 @@
 # FloStation - An arcade stick dedicated to emulation
 
+![Preview](preview.jpg)
+
+This arcade stick is primarily designed to integrate a RaspberryPi. So the back
+panel is made to provide HDMI to plug TV, USB for an additional controller,
+sound control and power supply connector.
+
 ## CAD files
 
 The project has been designed on FreeCAD. Source files are in the `cad` folder.
