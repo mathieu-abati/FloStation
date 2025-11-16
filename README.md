@@ -1,0 +1,27 @@
+# FloStation - An arcade stick dedicated to emulation
+
+## CAD files
+
+The project has been designed on FreeCAD. Source files are in the `cad` folder.
+
+Structure parts:
+- **side.FCStd**: left and right sides,
+- **side.pdf**: sides cutting map,
+- **top.FCStd**: control panel with joystick and buttons holes,
+- **top.pdf**: control panel drilling map,
+- **front.FCStd**: front panel with buttons holes,
+- **front.pdf**: front panel drilling map,
+- **back.FCStd**: back part with back connectors place,
+- **bottom.FCStd**: bottom part.
+
+Accessories:
+- **back_panel.FCStd**: connectors panel,
+- **back_panel.stl**: connectors panel for 3D printing,
+
+Place holders:
+- **SANWA_osbn_24.fcstd**: Sanwa 24mm buttons,
+- **ZIPPY_joystick.fcstd**: Zippy joystick with short shaft.
+
+There is also a full assembly files:
+- **assembly.FCStd**.
+
