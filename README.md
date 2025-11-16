@@ -25,3 +25,7 @@ Place holders:
 There is also a full assembly files:
 - **assembly.FCStd**.
 
+## Artwork files
+
+There is a Gimp template file `artwork/template.xcf`, to help you create your
+own artwork.
