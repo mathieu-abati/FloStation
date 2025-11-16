@@ -30,3 +30,10 @@ There is also a full assembly files:
 There is a Gimp template file `artwork/template.xcf`, to help you create your
 own artwork. The FloStation artwork file is provided in
 `artwork/flostation.xcf` file.
+
+## Bootsplash
+
+The boostphash video Blender project is in `bootsplash` directory.
+
+The `bootsplash/assets/ps2-startup-screen-sound-effect-hd.mp3` is not provided,
+so you have to get it by your own or replace it with another sound.
