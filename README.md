@@ -28,4 +28,5 @@ There is also a full assembly files:
 ## Artwork files
 
 There is a Gimp template file `artwork/template.xcf`, to help you create your
-own artwork.
+own artwork. The FloStation artwork file is provided in
+`artwork/flostation.xcf` file.
