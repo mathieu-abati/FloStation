@@ -2,9 +2,9 @@
 
 ![Preview](preview.jpg)
 
-This arcade stick is primarily designed to integrate a RaspberryPi. So the back
+This arcade stick is primarily designed to integrate a RaspberryPi. The back
 panel is made to provide HDMI to plug TV, USB for an additional controller,
-sound control and power supply connector.
+power supply connector and bottom backlight switch.
 
 Visit the [project official page](https://mathieu-abati.com/en/projects/flostation).
 
